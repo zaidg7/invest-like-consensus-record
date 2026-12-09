@@ -1,6 +1,6 @@
 {
-  "recorded_at_utc": "2026-12-08T08:13:11Z",
-  "prev_snapshot_sha256": "2b1dabd42d7f5517a5001876a08aaad0001d30adf9538c0adcd894716a336d15",
+  "recorded_at_utc": "2026-12-09T07:41:49Z",
+  "prev_snapshot_sha256": "0703726fc3e09248951df0314655bf3ff411b6a4ec8c02129b1b59730d6fd6e6",
   "source": "https://invest-like.com/api/public/consensus?min=5&limit=300",
   "data": {
     "filter": {
